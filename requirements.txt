@@ -1,0 +1,7 @@
+$req = @'
+streamlit
+pillow
+pdf2image
+pillow-heif
+reportlab
+'@; Set-Content -Path requirements.txt -Value $req
